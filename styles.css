@@ -1,0 +1,133 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+.activity-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #0056b3;
+    font-size: 24px;
+}
+
+.passage p {
+    margin-bottom: 20px;
+}
+
+/* BLANK STYLES */
+.blank {
+    display: inline-block;
+    min-width: 80px; /* Ensures a good blank length */
+    height: 1.2em;
+    border-bottom: 2px solid #0056b3;
+    padding: 0 5px;
+    margin: 0 2px;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+    color: #000;
+    background-color: #e6f0ff;
+    transition: background-color 0.2s;
+}
+
+.blank:hover {
+    background-color: #d0e0f0;
+}
+
+/* Feedback Styles */
+.correct {
+    color: green;
+    border-bottom: 2px solid green;
+    background-color: #e6ffe6;
+}
+
+.incorrect {
+    color: red;
+    border-bottom: 2px solid red;
+    background-color: #ffe6e6;
+}
+
+/* WORD BANK STYLES (for initial display) */
+#word-bank {
+    margin-top: 30px;
+    border-top: 2px solid #ccc;
+    padding-top: 20px;
+}
+
+#word-bank h2 {
+    color: #0056b3;
+    margin-top: 0;
+}
+
+.word-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.word-bank-item {
+    padding: 8px 15px;
+    background-color: #5bc0de;
+    color: white;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: grab; /* Indicates draggable/selectable */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* CONTROL BUTTONS */
+.controls {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.controls button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#check-answers {
+    background-color: #4CAF50; /* Green */
+    color: white;
+}
+
+#check-answers:hover {
+    background-color: #45a049;
+}
+
+#reset-activity {
+    background-color: #f44336; /* Red */
+    color: white;
+}
+
+#reset-activity:hover {
+    background-color: #da190b;
+}
+
+#feedback {
+    margin: 20px 0;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-align: center;
+}
